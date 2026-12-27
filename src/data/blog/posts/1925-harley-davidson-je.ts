@@ -21,11 +21,11 @@ export const harleyDavidsonJe1925 = {
   updatedAt: '2026-12-27',
   readingTime: 8,
   heroImage: {
-    src: '/images/services/vintage-restoration.jpg',
-    alt: 'Vintage motorcycle restoration at the Lang Restorations workshop, Traralgon Victoria',
-    width: 2000,
-    height: 1501,
-    caption: 'Vintage restoration at the Lang Restorations workshop, Traralgon — a 1925 Harley-Davidson JE is a build we are considering.',
+    src: '/images/blog/1925-harley-davidson-je/hero.jpg',
+    alt: 'A 1925 Harley-Davidson J-series F-head V-twin in olive green — the kind of vintage Harley big twin Lang Restorations is considering restoring',
+    width: 1120,
+    height: 683,
+    caption: 'A 1925 Harley-Davidson J-series big twin — the kind of vintage Harley we are considering restoring.',
   },
   metaTitle: '1925 Harley-Davidson JE: History, Restoration & Interest | Lang Restorations',
   metaDescription:
