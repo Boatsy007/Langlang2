@@ -1,23 +1,27 @@
 import { useState, useEffect, lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import { clsx } from 'clsx'
+// HomePage is loaded eagerly — it's the landing page and the LCP-critical
+// route, so it must render without an extra network round-trip.
 import { HomePage } from '@/pages/HomePage'
 
+// Every other route is code-split into its own chunk and loaded on demand,
+// keeping the initial JS payload small. Named exports are mapped to default.
 const WorkshopGame = lazy(() =>
   import('@/components/WorkshopGame/WorkshopGame').then((m) => ({ default: m.WorkshopGame }))
 )
-import { ProjectsPage } from '@/pages/ProjectsPage'
-import { ProjectDetailPage } from '@/pages/ProjectDetailPage'
-import { ForSalePage } from '@/pages/ForSalePage'
-import { ForSaleDetailPage } from '@/pages/ForSaleDetailPage'
-import { ServicesPage } from '@/pages/ServicesPage'
-import { ServiceDetailPage } from '@/pages/ServiceDetailPage'
-import { AboutPage } from '@/pages/AboutPage'
-import { MotorbikeShopTraralgonPage } from '@/pages/MotorbikeShopTraralgonPage'
-import { ContactPage } from '@/pages/ContactPage'
-import { NotFoundPage } from '@/pages/NotFoundPage'
-import { BlogPage } from '@/pages/BlogPage'
-import { BlogDetailPage } from '@/pages/BlogDetailPage'
+const ProjectsPage = lazy(() => import('@/pages/ProjectsPage').then((m) => ({ default: m.ProjectsPage })))
+const ProjectDetailPage = lazy(() => import('@/pages/ProjectDetailPage').then((m) => ({ default: m.ProjectDetailPage })))
+const ForSalePage = lazy(() => import('@/pages/ForSalePage').then((m) => ({ default: m.ForSalePage })))
+const ForSaleDetailPage = lazy(() => import('@/pages/ForSaleDetailPage').then((m) => ({ default: m.ForSaleDetailPage })))
+const ServicesPage = lazy(() => import('@/pages/ServicesPage').then((m) => ({ default: m.ServicesPage })))
+const ServiceDetailPage = lazy(() => import('@/pages/ServiceDetailPage').then((m) => ({ default: m.ServiceDetailPage })))
+const AboutPage = lazy(() => import('@/pages/AboutPage').then((m) => ({ default: m.AboutPage })))
+const MotorbikeShopTraralgonPage = lazy(() => import('@/pages/MotorbikeShopTraralgonPage').then((m) => ({ default: m.MotorbikeShopTraralgonPage })))
+const ContactPage = lazy(() => import('@/pages/ContactPage').then((m) => ({ default: m.ContactPage })))
+const NotFoundPage = lazy(() => import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })))
+const BlogPage = lazy(() => import('@/pages/BlogPage').then((m) => ({ default: m.BlogPage })))
+const BlogDetailPage = lazy(() => import('@/pages/BlogDetailPage').then((m) => ({ default: m.BlogDetailPage })))
 
 // Priority links shown on mobile nav bar
 const mobileLinks = [
@@ -318,6 +322,7 @@ export default function App() {
       <div className="min-h-screen bg-zinc-950 flex flex-col">
         <Nav />
         <div className="flex-1">
+          <Suspense fallback={<div className="min-h-screen bg-zinc-950" aria-busy="true" />}>
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/builds" element={<ProjectsPage />} />
@@ -333,6 +338,7 @@ export default function App() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
+          </Suspense>
         </div>
         <Footer onOpenGame={() => setGameOpen(true)} />
         {gameOpen && (
