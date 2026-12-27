@@ -8,11 +8,13 @@ import { hondaZ50HistoryValueBuyingGuide } from './posts/honda-z50-history-value
 import { bsaBantamD3PlungerHistoryRestoration } from './posts/bsa-bantam-d3-plunger-history-restoration'
 import { whatsIncludedFullMotorcycleRestoration } from './posts/whats-included-full-motorcycle-restoration'
 import { motorcycleWontStart10ThingsToCheck } from './posts/motorcycle-wont-start-10-things-to-check'
+import { harleyDavidsonJe1925 } from './posts/1925-harley-davidson-je'
 
 // ─── All posts (newest first) ─────────────────────────────────────────────────
 // To add a new post: import it here and add it to the array.
 
 export const blogPosts: BlogPost[] = [
+  harleyDavidsonJe1925,
   motorcycleWontStart10ThingsToCheck,
   whatsIncludedFullMotorcycleRestoration,
   bsaBantamD3PlungerHistoryRestoration,
