@@ -364,6 +364,29 @@ export function articleFaqNode(url: string, faqs: Array<{ question: string; answ
   }
 }
 
+// ─── 8b. Service — area/location pages (areaServed = a specific town) ───────
+
+export function localAreaServiceNode(opts: {
+  url: string
+  town: string
+  lat: number
+  lng: number
+}) {
+  return {
+    '@type': 'Service',
+    '@id': `${opts.url}#service`,
+    name: `Motorcycle Restoration — ${opts.town}`,
+    serviceType: 'Vintage & Classic Motorcycle Restoration',
+    provider: businessRef,
+    url: opts.url,
+    areaServed: {
+      '@type': 'City',
+      name: opts.town,
+      geo: { '@type': 'GeoCoordinates', latitude: opts.lat, longitude: opts.lng },
+    },
+  }
+}
+
 // ─── 9. FAQPage ────────────────────────────────────────────────────────────
 
 export function faqNode(faqs: FaqItem[]) {
