@@ -923,6 +923,78 @@ The work completed at Lang Restorations was a cosmetic restoration — bringing 
   },
 
   {
+    slug: '1974-honda-z50a-k2-u-type-mexican-yellow',
+    name: '1974 Honda Z50A K2 U-Type — Mexican Yellow / White',
+    year: 1974,
+    brand: 'Honda',
+    model: 'Z50A K2 U-Type (General Export)',
+    category: 'Vintage',
+    status: 'Sold',
+    featured: false,
+
+    metaTitle: '1974 Honda Z50A K2 U-Type Mexican Yellow Restoration | Vintage Honda Mini Trail — Lang Restorations Traralgon',
+    metaDescription:
+      'Completed ground-up restoration of a 1974 Honda Z50A K2 U-Type General Export in Mexican Yellow / White by Lang Restorations, Traralgon Victoria. A correct vintage Honda Mini Trail build — now sold.',
+
+    shortDescription:
+      'A completed ground-up restoration of a 1974 Honda Z50A K2 U-Type General Export, finished in Mexican Yellow with a white side panel — a correct, collectible Honda Mini Trail. Now sold.',
+
+    story: `The 1974 Honda Z50A K2 U-Type is a General Export variant of the Mini Trail that collectors track with particular care. As with every Z50 restoration, getting the year- and variant-correct details right — colour, hardware and specification — is central to producing a result that holds up to scrutiny.
+
+This example was restored ground-up at Lang Restorations and finished in vivid Mexican Yellow with the correct white side panel and the chrome "Honda Mini Trail" tank badge. The frame was stripped, prepared and refinished; the engine was worked through and reassembled; and the bike was brought back together with correct cycle parts, controls and finishes throughout.
+
+The finished machine is a clean, correct Mini Trail in the striking Mexican Yellow specification. This one has since sold, but it remains in our portfolio as an example of the Honda Z50 restoration work we do.`,
+
+    heroImage: {
+      src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/finished.jpg',
+      alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — completed Honda Mini Trail restoration by Lang Restorations, Traralgon Victoria',
+    },
+    galleryImages: [
+      {
+        src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/finished.jpg',
+        alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — completed restoration, left side',
+        caption: 'Completed restoration — Mexican Yellow with white side panel',
+      },
+      {
+        src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/hero.jpg',
+        alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — refinished frame and rebuilt engine during the build',
+        caption: 'During the build — refinished frame and rebuilt engine',
+      },
+    ],
+    beforeImage: {
+      src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/hero.jpg',
+      alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — during the build, refinished frame and engine',
+      caption: 'During the build',
+    },
+    afterImage: {
+      src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/finished.jpg',
+      alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — completed restoration by Lang Restorations',
+      caption: 'Completed — Lang Restorations, Traralgon',
+    },
+
+    specifications: [
+      { label: 'Engine', value: '49cc OHC four-stroke single' },
+      { label: 'Gearbox', value: '3-speed semi-automatic' },
+      { label: 'Handlebars', value: 'Folding — U-Type specification' },
+      { label: 'Colour', value: 'Mexican Yellow with white side panel' },
+      { label: 'Front suspension', value: 'Telescopic forks' },
+      { label: 'Brakes', value: 'Drum — front and rear' },
+      { label: 'Restoration scope', value: 'Ground-up restoration' },
+      { label: 'Status', value: 'Sold' },
+    ],
+
+    workCompleted: [
+      'Full disassembly and component inspection',
+      'Frame stripped, prepared and refinished in Mexican Yellow',
+      'Engine rebuild — seals, gaskets and internal inspection',
+      'Alloy engine cases cleaned and detailed',
+      'Correct white side panel, tinware paint and chrome "Mini Trail" badge',
+      'New cables, tyres, and consumables',
+      'Final assembly and inspection',
+    ],
+  },
+
+  {
     slug: '1997-99-honda-cr250-lusk-tribute',
     name: '1997/99 Honda CR250 — Lusk Tribute',
     year: 1997,

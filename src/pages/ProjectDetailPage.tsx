@@ -5,7 +5,7 @@ import { BeforeAfter } from '@/components/BeforeAfter'
 import { Picture } from '@/components/Picture'
 import { SpecTable } from '@/components/SpecTable'
 import { ProjectCard } from '@/components/ProjectCard'
-import { CategoryBadge, ProgressBadge } from '@/components/Badge'
+import { CategoryBadge, ProgressBadge, StatusBadge } from '@/components/Badge'
 import { Seo } from '@/components/Seo'
 import { Breadcrumb } from '@/components/Breadcrumb'
 import { buildGraph, businessNode, webPageNode, articleNode, breadcrumbNode } from '@/data/schema'
@@ -62,6 +62,7 @@ export function ProjectDetailPage() {
           <div className="flex items-center gap-2 mb-3">
             <CategoryBadge category={project.category} />
             {project.status === 'In Progress' && <ProgressBadge />}
+            {project.status === 'Sold' && <StatusBadge status="Sold" />}
           </div>
           <h1 className="text-4xl sm:text-6xl font-bold text-white tracking-tight mb-2">
             {project.name}
@@ -70,9 +71,11 @@ export function ProjectDetailPage() {
             {project.year} {project.brand} {project.model}
             {project.status === 'In Progress'
               ? ' · Restoration in progress'
-              : project.completionYear
-                ? ` · Completed ${project.completionYear}`
-                : ''}
+              : project.status === 'Sold'
+                ? ' · Completed — sold'
+                : project.completionYear
+                  ? ` · Completed ${project.completionYear}`
+                  : ''}
           </p>
         </div>
       </div>

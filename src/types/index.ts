@@ -18,7 +18,7 @@ export interface Specification {
 export type ProjectCategory = 'Motocross' | 'Classic' | 'Vintage'
 
 // Builds default to 'Completed' when status is omitted.
-export type ProjectStatus = 'Completed' | 'In Progress'
+export type ProjectStatus = 'Completed' | 'In Progress' | 'Sold'
 
 export interface Project {
   slug: Slug
