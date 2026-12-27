@@ -22,6 +22,7 @@ const ContactPage = lazy(() => import('@/pages/ContactPage').then((m) => ({ defa
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })))
 const BlogPage = lazy(() => import('@/pages/BlogPage').then((m) => ({ default: m.BlogPage })))
 const BlogDetailPage = lazy(() => import('@/pages/BlogDetailPage').then((m) => ({ default: m.BlogDetailPage })))
+const LocationPage = lazy(() => import('@/pages/LocationPage').then((m) => ({ default: m.LocationPage })))
 
 // Priority links shown on mobile nav bar
 const mobileLinks = [
@@ -46,6 +47,15 @@ const desktopLinks = [
   { to: '/blog', label: 'Blog', end: false },
   { to: '/about', label: 'About', end: false },
   { to: '/contact', label: 'Contact', end: false },
+]
+
+// Gippsland location/service-area pages (footer, site-wide)
+const AREA_LINKS = [
+  { to: '/motorbike-shop-morwell', label: 'Morwell' },
+  { to: '/motorbike-shop-moe', label: 'Moe' },
+  { to: '/motorbike-shop-sale', label: 'Sale' },
+  { to: '/motorbike-shop-warragul', label: 'Warragul' },
+  { to: '/motorbike-shop-bairnsdale', label: 'Bairnsdale' },
 ]
 
 const linkBase = 'px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap block'
@@ -299,6 +309,18 @@ function Footer({ onOpenGame }: { onOpenGame: () => void }) {
           >
             Motorbike Shop Traralgon — Motorcycle Restoration &amp; Engine Rebuilds
           </NavLink>
+          <div className="flex flex-wrap gap-x-3 gap-y-1 mt-1">
+            <span className="text-xs text-zinc-700">Gippsland service areas:</span>
+            {AREA_LINKS.map((a) => (
+              <NavLink
+                key={a.to}
+                to={a.to}
+                className="text-xs text-zinc-600 hover:text-zinc-400 transition-colors"
+              >
+                {a.label}
+              </NavLink>
+            ))}
+          </div>
         </div>
         <SocialIcons />
         <button
@@ -335,6 +357,11 @@ export default function App() {
             <Route path="/blog/:slug" element={<BlogDetailPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/motorbike-shop-traralgon" element={<MotorbikeShopTraralgonPage />} />
+            <Route path="/motorbike-shop-morwell" element={<LocationPage slug="morwell" />} />
+            <Route path="/motorbike-shop-moe" element={<LocationPage slug="moe" />} />
+            <Route path="/motorbike-shop-sale" element={<LocationPage slug="sale" />} />
+            <Route path="/motorbike-shop-warragul" element={<LocationPage slug="warragul" />} />
+            <Route path="/motorbike-shop-bairnsdale" element={<LocationPage slug="bairnsdale" />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
