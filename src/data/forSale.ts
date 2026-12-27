@@ -392,7 +392,7 @@ For the serious Honda Mini Trail collector. Documentation available.`,
     brand: 'Honda',
     model: 'Z50 A K2',
     priceLabel: 'Contact for Price',
-    status: 'Available',
+    status: 'Sold',
     condition: 'Restored',
 
     shortDescription:
