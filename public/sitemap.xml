@@ -231,10 +231,15 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://langrestorations.com.au/builds/1974-honda-z50a-k2-u-type-mexican-yellow</loc>
-    <lastmod>2026-09-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://langrestorations.com.au/builds/1974-yamaha-tz350</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://langrestorations.com.au/images/projects/1974-yamaha-tz350/hero.jpg</image:loc>
+      <image:title>1974 Yamaha TZ350 Cosmetic Restoration — Lang Restorations</image:title>
+      <image:caption>1974 Yamaha TZ350 road racer cosmetic restoration in Hostettler-Yamaha livery, Lang Restorations Traralgon Victoria</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://langrestorations.com.au/builds/1997-99-honda-cr250-lusk-tribute</loc>

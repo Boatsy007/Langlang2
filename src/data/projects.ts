@@ -870,56 +870,55 @@ The result is a Honda Mini Trail that honours the early K2 while carrying a cons
   },
 
   {
-    slug: '1974-honda-z50a-k2-u-type-mexican-yellow',
-    name: '1974 Honda Z50A K2 U-Type — Mexican Yellow / White',
+    slug: '1974-yamaha-tz350',
+    name: '1974 Yamaha TZ350',
     year: 1974,
-    brand: 'Honda',
-    model: 'Z50A K2 U-Type (General Export)',
+    brand: 'Yamaha',
+    model: 'TZ350',
     category: 'Vintage',
-    status: 'In Progress',
     featured: false,
 
-    metaTitle: '1974 Honda Z50A K2 U-Type Mexican Yellow Restoration (In Progress) | Lang Restorations Traralgon',
+    metaTitle: '1974 Yamaha TZ350 Cosmetic Restoration | Classic Yamaha Road Racer — Lang Restorations Traralgon',
     metaDescription:
-      'Current restoration project: a 1974 Honda Z50A K2 U-Type General Export in Mexican Yellow / White, under way at Lang Restorations in Traralgon, Victoria. Follow the build as it progresses.',
+      'A 1974 Yamaha TZ350 cosmetic restoration by Lang Restorations, Traralgon Victoria — Yamaha\'s classic 347cc two-stroke production road racer, finished in the Hostettler-Yamaha / Walter Pfirter race livery.',
 
     shortDescription:
-      'A 1974 Honda Z50A K2 U-Type General Export currently under restoration at Lang Restorations, finished in Mexican Yellow with a white side panel. A build in progress — follow it from bare frame to finished machine.',
+      'A cosmetic restoration of a 1974 Yamaha TZ350 — Yamaha\'s legendary over-the-counter production road racer — finished in the iconic Hostettler-Yamaha race livery of Swiss rider Walter Pfirter.',
 
-    story: `The 1974 Honda Z50A K2 U-Type is the latest Mini Trail to come through the Lang Restorations workshop, and this build is currently under way. The U-Type designation marks a specific General Export variant of the Z50 A that collectors track with particular care, and — like every Z50 restoration — getting the year- and variant-correct details right is central to the work.
+    story: `The Yamaha TZ350 is one of the most significant production road-racing motorcycles ever built. Through the 1970s, Yamaha's over-the-counter TZ racers put genuinely competitive two-stroke machinery into the hands of privateers around the world, and the 347cc twin became a fixture of club, national and international grids. For a privateer, a TZ was the bike you could buy and win on — and that accessibility is a large part of why these machines are so revered today.
 
-At this stage the frame has been stripped, prepared, and refinished in vivid Mexican Yellow, and the engine has been worked through and reassembled ready for fitting. The bare, freshly finished frame and detailed alloy engine give an early sense of where this build is heading: a clean, correct Mini Trail in the striking Mexican Yellow and white specification.
+This 1974 TZ350 is finished in the unmistakable Hostettler-Yamaha livery. Hostettler was Yamaha's long-standing Swiss importer and race operation, and this bike carries the number 23 and the name of Swiss racer Walter Pfirter, presented in tribute to the late rider. The red, white and blue fairing, period sponsor decals and Swiss detailing capture a specific and evocative chapter of 1970s European road racing.
 
-From here the restoration moves on to reassembly — mounting the engine in the finished frame, fitting the tinware in Mexican Yellow with its white side panel and chrome "Honda Mini Trail" badge, and completing the cycle parts, wiring, and controls. This page will be updated with finished photography once the build is complete.`,
+The work completed at Lang Restorations was a cosmetic restoration — bringing the fairing, tank, seat unit, paint, livery and finishes back to race-presentation standard while preserving the character of a genuine period Yamaha racer. The result is a TZ350 that looks every bit the part on display, honouring both the model's racing heritage and the Hostettler-Yamaha colours it wears.`,
 
     heroImage: {
-      src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/hero.jpg',
-      alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — restoration in progress at Lang Restorations, Traralgon Victoria',
+      src: '/images/projects/1974-yamaha-tz350/hero.jpg',
+      alt: '1974 Yamaha TZ350 road racer — cosmetic restoration in Hostettler-Yamaha livery by Lang Restorations, Traralgon Victoria',
     },
     galleryImages: [
       {
-        src: '/images/projects/1974-honda-z50a-k2-u-type-mexican-yellow/hero.jpg',
-        alt: '1974 Honda Z50A K2 U-Type Mexican Yellow — freshly refinished frame and rebuilt engine',
-        caption: 'In progress — frame refinished in Mexican Yellow, engine reassembled and ready to fit',
+        src: '/images/projects/1974-yamaha-tz350/hero.jpg',
+        alt: '1974 Yamaha TZ350 — completed cosmetic restoration in Hostettler-Yamaha No. 23 race livery',
+        caption: 'Completed cosmetic restoration — Hostettler-Yamaha livery, Lang Restorations Traralgon',
       },
     ],
 
     specifications: [
-      { label: 'Engine', value: '49cc OHC four-stroke single' },
-      { label: 'Gearbox', value: '3-speed semi-automatic' },
-      { label: 'Handlebars', value: 'Folding — U-Type specification' },
-      { label: 'Colour', value: 'Mexican Yellow with white side panel' },
+      { label: 'Engine', value: '347cc air-cooled parallel-twin two-stroke' },
+      { label: 'Gearbox', value: '6-speed' },
+      { label: 'Induction', value: 'Twin carburettors' },
       { label: 'Front suspension', value: 'Telescopic forks' },
-      { label: 'Brakes', value: 'Drum — front and rear' },
-      { label: 'Restoration scope', value: 'Restoration in progress' },
+      { label: 'Brakes', value: 'Drum — period race specification' },
+      { label: 'Livery', value: 'Hostettler-Yamaha — No. 23, W. Pfirter' },
+      { label: 'Restoration scope', value: 'Cosmetic restoration' },
     ],
 
     workCompleted: [
-      'Full disassembly and component inspection',
-      'Frame stripped, prepared and refinished in Mexican Yellow',
-      'Engine worked through, reassembled and ready for fitting',
-      'Alloy engine cases cleaned and detailed',
-      'Reassembly, tinware paint and final detailing still to come',
+      'Cosmetic restoration — fairing, fuel tank, seat unit and bodywork',
+      'Period-correct Hostettler-Yamaha race livery and sponsor decals',
+      'Paint and finish work to race-presentation standard',
+      'Detailing of cycle parts, fittings and fasteners',
+      'Final assembly and presentation',
     ],
   },
 
