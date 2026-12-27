@@ -58,6 +58,17 @@
 
   <!-- Blog -->
   <url>
+    <loc>https://langrestorations.com.au/blog/1925-harley-davidson-je</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://langrestorations.com.au/images/services/vintage-restoration.jpg</image:loc>
+      <image:title>1925 Harley-Davidson JE — History, Restoration &amp; Interest | Lang Restorations</image:title>
+      <image:caption>1925 Harley-Davidson JE restoration spotlight — Lang Restorations, Traralgon Victoria</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://langrestorations.com.au/blog</loc>
     <lastmod>2026-09-17</lastmod>
     <changefreq>weekly</changefreq>
